@@ -1,0 +1,1 @@
+Ervin chai wiki footer
